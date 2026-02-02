@@ -1,0 +1,18 @@
+{
+    "kind": "collectionType",
+    "collectionName": "leaders",
+    "info": { "singularName": "leader", "pluralName": "leaders", "displayName": "Liderlar" },
+    "options": { "draftAndPublish": true },
+    "attributes": {
+      "first_name": { "type": "string" },
+      "last_name": { "type": "string" },
+      "avatar": { "type": "media", "multiple": false },
+      "field_and_course": { "type": "string" },
+      "specialty": { "type": "string" },
+      "position": { "type": "string" },
+      "leader_task": { "type": "text" },
+      "biography": { "type": "blocks" },
+      "additional_images": { "type": "media", "multiple": true },
+      "text_content": { "type": "blocks" }
+    }
+  }

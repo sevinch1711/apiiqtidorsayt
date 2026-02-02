@@ -1,0 +1,18 @@
+{
+    "kind": "collectionType",
+    "collectionName": "achievements",
+    "info": { "singularName": "achievement", "pluralName": "achievements", "displayName": "Talaba Yutuqlari" },
+    "options": { "draftAndPublish": true },
+    "attributes": {
+      "main_photo": { "type": "media", "multiple": false },
+      "first_name": { "type": "string" },
+      "last_name": { "type": "string" },
+      "achievement_title": { "type": "string" },
+      "sub_description": { "type": "text" },
+      "description": { "type": "blocks" },
+      "gallery": { "type": "media", "multiple": true },
+      "course": { "type": "string" },
+      "department": { "type": "string" },
+      "scale": { "type": "enumeration", "enum": ["Xalqaro", "Respublika", "Universitet"] }
+    }
+  }

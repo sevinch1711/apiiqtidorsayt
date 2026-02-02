@@ -1,0 +1,13 @@
+{
+    "kind": "collectionType",
+    "collectionName": "iqtidorli_bolims",
+    "info": { "singularName": "iqtidorli-bolim", "pluralName": "iqtidorli-bolims", "displayName": "Iqtidorli Bo'lim" },
+    "options": { "draftAndPublish": true },
+    "attributes": {
+      "nizom": { "type": "media", "multiple": false, "allowedTypes": ["files"] },
+      "matn": { "type": "blocks" },
+      "single_rasm": { "type": "media", "multiple": false },
+      "gallery": { "type": "media", "multiple": true },
+      "vazifa": { "type": "text" }
+    }
+  }

@@ -1,0 +1,13 @@
+{
+    "kind": "collectionType",
+    "collectionName": "ilmiy_bolims",
+    "info": { "singularName": "ilmiy-bolim", "pluralName": "ilmiy-bolims", "displayName": "Ilmiy Bo'lim" },
+    "options": { "draftAndPublish": true },
+    "attributes": {
+      "nizom": { "type": "media", "multiple": false, "allowedTypes": ["files"] },
+      "matn": { "type": "blocks" },
+      "single_rasm": { "type": "media", "multiple": false },
+      "gallery": { "type": "media", "multiple": true },
+      "vazifa": { "type": "text" }
+    }
+  }

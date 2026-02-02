@@ -1,0 +1,15 @@
+{
+  "kind": "collectionType",
+  "collectionName": "scholarships",
+  "info": { "singularName": "scholarship", "pluralName": "scholarships", "displayName": "Stipendiyalar" },
+  "options": { "draftAndPublish": true },
+  "attributes": {
+    "title": { "type": "string" },
+    "field": { "type": "string" },
+    "requirements": { "type": "blocks" },
+    "regulations": { "type": "media", "multiple": true },
+    "source": { "type": "string" },
+    "content": { "type": "blocks" },
+    "bosqich": { "type": "string" }
+  }
+}

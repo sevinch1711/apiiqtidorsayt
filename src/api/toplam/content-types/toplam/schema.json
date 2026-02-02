@@ -1,0 +1,15 @@
+{
+    "kind": "collectionType",
+    "collectionName": "toplams",
+    "info": { "singularName": "toplam", "pluralName": "toplams", "displayName": "To'plamlar" },
+    "attributes": {
+      "title": { "type": "string" },
+      "sana": { "type": "date" },
+      "isbn": { "type": "string" },
+      "sahifalar_soni": { "type": "integer" },
+      "rasm": { "type": "media" },
+      "subdesc": { "type": "text" },
+      "desc": { "type": "blocks" },
+      "fayl": { "type": "media" }
+    }
+  }
