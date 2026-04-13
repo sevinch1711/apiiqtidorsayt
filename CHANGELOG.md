@@ -1,0 +1,1 @@
+- 2026-04-13: Update API response types
