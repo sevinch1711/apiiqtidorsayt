@@ -1,2 +1,3 @@
 - 2026-04-13: Update API response types
 - 2026-05-16: Update API response types
+- 2026-08-12: Update API response types
